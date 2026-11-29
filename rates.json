@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T18:43:04.192Z",
+  "updated_at": "2026-11-29T00:10:37.937Z",
   "source": "funpay",
   "exchange_rates": {
     "USD": 82.27,
@@ -12,34 +12,34 @@
       "display_name": "Path of Exile 1",
       "currency_name": "Божественные сферы",
       "league": "(PC) Mirage",
-      "price_RUB": 0.8309,
+      "price_RUB": 0.7322,
       "change_24h": null,
       "change_7d": null,
-      "updated_at": "2026-11-28T18:40:44.957Z",
+      "updated_at": "2026-11-29T00:08:20.827Z",
       "trades": [
         {
+          "price": 0.7322,
+          "amount": 380
+        },
+        {
           "price": 0.8309,
-          "amount": 887
+          "amount": 4600
         },
         {
-          "price": 0.8392,
-          "amount": 1500
+          "price": 0.8803,
+          "amount": 1400
         },
         {
-          "price": 0.8556,
-          "amount": 900
+          "price": 0.905,
+          "amount": 4200
         },
         {
           "price": 0.9132,
           "amount": 6000
         },
         {
-          "price": 0.9297,
-          "amount": 566
-        },
-        {
           "price": 0.9379,
-          "amount": 676407
+          "amount": 1580
         },
         {
           "price": 0.979,
@@ -54,23 +54,23 @@
           "amount": 2000
         },
         {
-          "price": 1.01,
-          "amount": 1522
+          "price": 1,
+          "amount": 349
         }
       ],
       "trades_tops": [
+        0.7322,
         0.8309,
-        0.8392,
-        0.8556,
+        0.8803,
+        0.905,
         0.9132,
-        0.9297,
         0.9379,
         0.979,
         0.9872,
         1,
-        1.01
+        1
       ],
-      "sellers": 258,
+      "sellers": 244,
       "error": null
     },
     "poe2:divine-orb": {
@@ -79,14 +79,14 @@
       "display_name": "Path of Exile 2",
       "currency_name": "Божественные сферы",
       "league": "Fate of the Vaal",
-      "price_RUB": 0.107,
+      "price_RUB": 0.1399,
       "change_24h": null,
       "change_7d": null,
-      "updated_at": "2026-11-28T18:41:21.930Z",
+      "updated_at": "2026-11-29T00:08:57.432Z",
       "trades": [
         {
-          "price": 0.107,
-          "amount": 34389914
+          "price": 0.1399,
+          "amount": 99999
         },
         {
           "price": 0.0086,
@@ -106,11 +106,11 @@
         },
         {
           "price": 0.0099,
-          "amount": 5000
+          "amount": 7135
         },
         {
           "price": 0.0099,
-          "amount": 7135
+          "amount": 5000
         },
         {
           "price": 0.0111,
@@ -122,11 +122,11 @@
         },
         {
           "price": 0.0111,
-          "amount": 5000
+          "amount": 6000
         }
       ],
       "trades_tops": [
-        0.107,
+        0.1399,
         0.0086,
         0.0086,
         0.0099,
@@ -137,7 +137,7 @@
         0.0111,
         0.0111
       ],
-      "sellers": 2248,
+      "sellers": 2097,
       "error": null
     },
     "le:gold": {
@@ -149,7 +149,7 @@
       "price_RUB": 1.46,
       "change_24h": null,
       "change_7d": null,
-      "updated_at": "2026-11-28T18:41:58.867Z",
+      "updated_at": "2026-11-29T00:09:33.470Z",
       "trades": [
         {
           "price": 1.46,
@@ -184,12 +184,12 @@
           "amount": 1000000000000
         },
         {
-          "price": 3.29,
-          "amount": 1680000000
+          "price": 3.37,
+          "amount": 1000000000000000
         },
         {
           "price": 3.37,
-          "amount": 1000000000000000
+          "amount": 9999241000000
         }
       ],
       "trades_tops": [
@@ -201,10 +201,10 @@
         1.89,
         2.22,
         2.39,
-        3.29,
+        3.37,
         3.37
       ],
-      "sellers": 64,
+      "sellers": 61,
       "error": null
     },
     "tli:flame-elementium": {
@@ -216,7 +216,7 @@
       "price_RUB": 0.0255,
       "change_24h": null,
       "change_7d": null,
-      "updated_at": "2026-11-28T18:42:35.252Z",
+      "updated_at": "2026-11-29T00:10:09.572Z",
       "trades": [
         {
           "price": 0.0255,
@@ -236,10 +236,6 @@
         },
         {
           "price": 0.0255,
-          "amount": 85000
-        },
-        {
-          "price": 0.0255,
           "amount": 8404694
         },
         {
@@ -252,11 +248,15 @@
         },
         {
           "price": 0.0263,
-          "amount": 81304732
+          "amount": 81197077
         },
         {
           "price": 0.028,
           "amount": 64721471
+        },
+        {
+          "price": 0.028,
+          "amount": 65412500
         }
       ],
       "trades_tops": [
@@ -267,11 +267,11 @@
         0.0255,
         0.0255,
         0.0255,
-        0.0255,
         0.0263,
+        0.028,
         0.028
       ],
-      "sellers": 170,
+      "sellers": 158,
       "error": null
     },
     "quinfall:gold": {
@@ -283,15 +283,11 @@
       "price_RUB": 0.5759,
       "change_24h": null,
       "change_7d": null,
-      "updated_at": "2026-11-28T18:43:03.971Z",
+      "updated_at": "2026-11-29T00:10:37.703Z",
       "trades": [
         {
           "price": 0.5759,
           "amount": 13000000000
-        },
-        {
-          "price": 0.6335,
-          "amount": 24000000000
         },
         {
           "price": 0.6911,
@@ -322,13 +318,16 @@
           "amount": 40084000000
         },
         {
-          "price": 0.8885,
-          "amount": 19499000000
+          "price": 0.9626,
+          "amount": 1000000000
+        },
+        {
+          "price": 0.9872,
+          "amount": 9003500000000
         }
       ],
       "trades_tops": [
         0.5759,
-        0.6335,
         0.6911,
         0.7404,
         0.7569,
@@ -336,9 +335,10 @@
         0.7569,
         0.798,
         0.8145,
-        0.8885
+        0.9626,
+        0.9872
       ],
-      "sellers": 42,
+      "sellers": 39,
       "error": null
     }
   }
